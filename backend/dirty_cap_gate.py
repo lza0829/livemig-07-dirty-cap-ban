@@ -1,0 +1,40 @@
+"""顶层兼容 shim：``import dirty_cap_gate`` → 功能包实现。
+
+规范实现位于 ``app/modules/脏页顶格拒追/dirty_cap_gate.py``。
+"""
+from app.modules.脏页顶格拒追.dirty_cap_gate import *  # noqa: F401,F403
+from app.modules.脏页顶格拒追.dirty_cap_gate import (  # noqa: F401
+    DDL,
+    EXIT_HALF_KILL,
+    DirtyCapError,
+    DirtyCapGate,
+    DirtyCapHalfWriteError,
+    DirtyCapTornError,
+    dirty_cap_ok,
+    dirty_cap_torn,
+    五处对照,
+    对拍,
+    导出,
+    导出CSV,
+    导出CSV文本,
+    导出脏页计数,
+    半写拒证,
+    揭证,
+    揭净,
+    灌脏,
+    点追,
+    清残,
+    置脏页数,
+    降脏,
+    读拒证,
+    最新有效拒证,
+    总览,
+    写拒证,
+    闸判,
+    脏顶闸,
+    seed,
+    seed_脏顶,
+    错码_半写残证,
+    错码_顶格仍追,
+    错码_无证仍追,
+)

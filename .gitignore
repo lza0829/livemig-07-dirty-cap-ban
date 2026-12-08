@@ -1,0 +1,7 @@
+frontend/node_modules/
+frontend/node_modules_aside/
+frontend/dist/
+backend/.venv/
+backend/data/
+**/__pycache__/
+.pytest_cache/
